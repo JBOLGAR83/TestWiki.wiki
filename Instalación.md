@@ -5,4 +5,6 @@
 
 Finalizar con `nmp instal` 
 
+limpiar ramas creadas
+
 Volver a la [Home](Home)
