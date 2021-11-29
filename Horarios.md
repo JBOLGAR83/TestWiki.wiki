@@ -2,6 +2,6 @@
 
 Creada desde Github
 
-![https://www.defensa.gob.es/resources/imgs/Logo_MINISDEF.png)](https://www.defensa.gob.es/)]
+[![Logo Ministerio Defensa](https://www.defensa.gob.es/resources/imgs/Logo_MINISDEF.png)](https://www.defensa.gob.es/)
 
 [Horarios](https://web.institutomilitar.com/semanal.html)
